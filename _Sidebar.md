@@ -1,6 +1,6 @@
 ## Table of contents
 
-- [Homepage](https://github.com/LorenzoScebba/azure-boards-pbi-autorule/wiki/)
+[Homepage](https://github.com/LorenzoScebba/azure-boards-pbi-autorule/wiki/)
 
 <details>
   <summary>Configuring</summary>
